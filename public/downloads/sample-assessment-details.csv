@@ -1,0 +1,7 @@
+Candidate_ID,Candidate_Alias,Job_Family,Primary_Skills,CSharp_Score,Java_Score,SQL_Score,React_Score,Overall_Percentile,Proctoring_Status,Center_Location,Assessment_Date,Result,Data_Notice
+SKW-DEMO-001,Demo Candidate A,Software Development,C#; Java; SQL,88,84,91,79,85,Verified (Demo),Bangalore,2026-12-10,PASS,Synthetic Demo
+SKW-DEMO-002,Demo Candidate B,Software Development,C#; Java; SQL,82,86,85,81,84,Verified (Demo),Bangalore,2026-12-11,PASS,Synthetic Demo
+SKW-DEMO-003,Demo Candidate C,Data Science,Python; SQL; Analytics,72,75,92,70,81,Verified (Demo),Hyderabad,2026-12-12,PASS,Synthetic Demo
+SKW-DEMO-004,Demo Candidate D,Software Development,Java; React; SQL,79,90,84,88,86,Verified (Demo),Chennai,2026-12-13,PASS,Synthetic Demo
+SKW-DEMO-005,Demo Candidate E,Cloud & DevOps,C#; SQL; Cloud,85,78,88,74,80,Verified (Demo),Pune,2026-12-14,PASS,Synthetic Demo
+SKW-DEMO-006,Demo Candidate F,Software Development,Python; SQL; React,76,80,83,86,82,Verified (Demo),Bangalore,2026-12-15,PASS,Synthetic Demo

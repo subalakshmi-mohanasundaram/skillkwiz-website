@@ -1,0 +1,153 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+3 0 obj
+<< /Length 7289 >>
+stream
+0.000 0.255 0.553 rg
+0.0 700.0 612.0 92.0 re f
+1.000 0.616 0.000 rg
+0.0 694.0 153.0 6.0 re f
+0.969 0.235 0.361 rg
+153.0 694.0 153.0 6.0 re f
+0.165 0.545 0.918 rg
+306.0 694.0 153.0 6.0 re f
+0.282 0.792 0.929 rg
+459.0 694.0 153.0 6.0 re f
+BT /F2 24 Tf 1.000 1.000 1.000 rg 1 0 0 1 40.0 750.0 Tm (SkillKwiz) Tj ET
+BT /F1 10 Tf 0.765 0.875 1.000 rg 1 0 0 1 40.0 732.0 Tm (How much do you know?) Tj ET
+BT /F1 9 Tf 0.886 0.910 0.941 rg 1 0 0 1 40.0 714.0 Tm (Employer Batch Evaluation Overview) Tj ET
+BT /F2 14 Tf 1.000 0.616 0.000 rg 1 0 0 1 390.0 752.0 Tm (ASSESSMENT REPORT) Tj ET
+BT /F1 9 Tf 1.000 1.000 1.000 rg 1 0 0 1 390.0 734.0 Tm (Report ID: SKW-BATCH-2026-0098) Tj ET
+BT /F2 9 Tf 0.282 0.792 0.929 rg 1 0 0 1 390.0 720.0 Tm (Status: DEMO / SAMPLE ONLY) Tj ET
+0.945 0.961 0.976 rg
+0.796 0.835 0.882 RG 0.8 w
+40.0 610.0 532.0 62.0 re B
+BT /F2 9 Tf 0.392 0.455 0.545 rg 1 0 0 1 56.0 650.0 Tm (Client Organization:) Tj ET
+BT /F2 11 Tf 0.000 0.255 0.553 rg 1 0 0 1 175.0 650.0 Tm (Example Enterprise Corp \(Demo\)) Tj ET
+BT /F2 9 Tf 0.392 0.455 0.545 rg 1 0 0 1 56.0 632.0 Tm (Job Family / Track:) Tj ET
+BT /F1 10 Tf 0.122 0.161 0.216 rg 1 0 0 1 175.0 632.0 Tm (Software Development & Cloud Engineering) Tj ET
+BT /F2 9 Tf 0.392 0.455 0.545 rg 1 0 0 1 390.0 650.0 Tm (Batch Date:) Tj ET
+BT /F1 10 Tf 0.122 0.161 0.216 rg 1 0 0 1 455.0 650.0 Tm (December 2026) Tj ET
+BT /F2 9 Tf 0.392 0.455 0.545 rg 1 0 0 1 390.0 632.0 Tm (Candidates:) Tj ET
+BT /F1 10 Tf 0.122 0.161 0.216 rg 1 0 0 1 455.0 632.0 Tm (25 Evaluated \(Demo\)) Tj ET
+0.000 0.255 0.553 rg
+40.0 532.0 124.0 62.0 re f
+BT /F2 8.5 Tf 0.886 0.910 0.941 rg 1 0 0 1 54.0 574.0 Tm (AVG SCORE) Tj ET
+BT /F2 20 Tf 1.000 1.000 1.000 rg 1 0 0 1 54.0 548.0 Tm (81.4%) Tj ET
+0.165 0.545 0.918 rg
+176.0 532.0 124.0 62.0 re f
+BT /F2 8.5 Tf 0.886 0.910 0.941 rg 1 0 0 1 190.0 574.0 Tm (PASS RATE) Tj ET
+BT /F2 20 Tf 1.000 1.000 1.000 rg 1 0 0 1 190.0 548.0 Tm (88.0%) Tj ET
+0.412 0.133 0.435 rg
+312.0 532.0 124.0 62.0 re f
+BT /F2 8.5 Tf 0.886 0.910 0.941 rg 1 0 0 1 326.0 574.0 Tm (TIME SAVED) Tj ET
+BT /F2 20 Tf 1.000 1.000 1.000 rg 1 0 0 1 326.0 548.0 Tm (40%) Tj ET
+0.969 0.235 0.361 rg
+448.0 532.0 124.0 62.0 re f
+BT /F2 8.5 Tf 0.886 0.910 0.941 rg 1 0 0 1 462.0 574.0 Tm (INTEGRITY) Tj ET
+BT /F2 20 Tf 1.000 1.000 1.000 rg 1 0 0 1 462.0 548.0 Tm (99.6%) Tj ET
+BT /F2 11 Tf 0.000 0.255 0.553 rg 1 0 0 1 40.0 502.0 Tm (COHORT SKILL BENCHMARKS \(SYNTHETIC SAMPLE DATA\)) Tj ET
+0.000 0.255 0.553 RG 1.2 w 40.0 496.0 m 572.0 496.0 l S
+0.000 0.255 0.553 rg
+40.0 470.0 532.0 22.0 re f
+BT /F2 9 Tf 1.000 1.000 1.000 rg 1 0 0 1 50.0 478.0 Tm (Assessment Module) Tj ET
+BT /F2 9 Tf 1.000 1.000 1.000 rg 1 0 0 1 240.0 478.0 Tm (Avg Score) Tj ET
+BT /F2 9 Tf 1.000 1.000 1.000 rg 1 0 0 1 320.0 478.0 Tm (Top Quartile) Tj ET
+BT /F2 9 Tf 1.000 1.000 1.000 rg 1 0 0 1 410.0 478.0 Tm (Median) Tj ET
+BT /F2 9 Tf 1.000 1.000 1.000 rg 1 0 0 1 490.0 478.0 Tm (Benchmark) Tj ET
+1.000 1.000 1.000 rg
+0.886 0.910 0.941 RG 0.8 w
+40.0 442.0 532.0 26.0 re B
+BT /F2 9 Tf 0.118 0.161 0.231 rg 1 0 0 1 50.0 451.0 Tm (Core Programming \(C# / Java\)) Tj ET
+BT /F2 9 Tf 0.000 0.255 0.553 rg 1 0 0 1 240.0 451.0 Tm (82%) Tj ET
+BT /F1 9 Tf 0.200 0.255 0.333 rg 1 0 0 1 320.0 451.0 Tm (93%) Tj ET
+BT /F1 9 Tf 0.200 0.255 0.333 rg 1 0 0 1 410.0 451.0 Tm (81%) Tj ET
+BT /F2 9 Tf 0.082 0.502 0.239 rg 1 0 0 1 490.0 451.0 Tm (75% \(Met\)) Tj ET
+0.973 0.980 0.988 rg
+0.886 0.910 0.941 RG 0.8 w
+40.0 414.0 532.0 26.0 re B
+BT /F2 9 Tf 0.118 0.161 0.231 rg 1 0 0 1 50.0 423.0 Tm (Database & SQL Querying) Tj ET
+BT /F2 9 Tf 0.000 0.255 0.553 rg 1 0 0 1 240.0 423.0 Tm (86%) Tj ET
+BT /F1 9 Tf 0.200 0.255 0.333 rg 1 0 0 1 320.0 423.0 Tm (96%) Tj ET
+BT /F1 9 Tf 0.200 0.255 0.333 rg 1 0 0 1 410.0 423.0 Tm (85%) Tj ET
+BT /F2 9 Tf 0.082 0.502 0.239 rg 1 0 0 1 490.0 423.0 Tm (75% \(Met\)) Tj ET
+1.000 1.000 1.000 rg
+0.886 0.910 0.941 RG 0.8 w
+40.0 386.0 532.0 26.0 re B
+BT /F2 9 Tf 0.118 0.161 0.231 rg 1 0 0 1 50.0 395.0 Tm (Web Frontend \(HTML/CSS/React\)) Tj ET
+BT /F2 9 Tf 0.000 0.255 0.553 rg 1 0 0 1 240.0 395.0 Tm (78%) Tj ET
+BT /F1 9 Tf 0.200 0.255 0.333 rg 1 0 0 1 320.0 395.0 Tm (90%) Tj ET
+BT /F1 9 Tf 0.200 0.255 0.333 rg 1 0 0 1 410.0 395.0 Tm (77%) Tj ET
+BT /F2 9 Tf 0.082 0.502 0.239 rg 1 0 0 1 490.0 395.0 Tm (70% \(Met\)) Tj ET
+0.973 0.980 0.988 rg
+0.886 0.910 0.941 RG 0.8 w
+40.0 358.0 532.0 26.0 re B
+BT /F2 9 Tf 0.118 0.161 0.231 rg 1 0 0 1 50.0 367.0 Tm (Cloud & DevOps Fundamentals) Tj ET
+BT /F2 9 Tf 0.000 0.255 0.553 rg 1 0 0 1 240.0 367.0 Tm (74%) Tj ET
+BT /F1 9 Tf 0.200 0.255 0.333 rg 1 0 0 1 320.0 367.0 Tm (87%) Tj ET
+BT /F1 9 Tf 0.200 0.255 0.333 rg 1 0 0 1 410.0 367.0 Tm (73%) Tj ET
+BT /F2 9 Tf 0.082 0.502 0.239 rg 1 0 0 1 490.0 367.0 Tm (70% \(Met\)) Tj ET
+1.000 1.000 1.000 rg
+0.886 0.910 0.941 RG 0.8 w
+40.0 330.0 532.0 26.0 re B
+BT /F2 9 Tf 0.118 0.161 0.231 rg 1 0 0 1 50.0 339.0 Tm (Security & Secure Coding) Tj ET
+BT /F2 9 Tf 0.000 0.255 0.553 rg 1 0 0 1 240.0 339.0 Tm (84%) Tj ET
+BT /F1 9 Tf 0.200 0.255 0.333 rg 1 0 0 1 320.0 339.0 Tm (95%) Tj ET
+BT /F1 9 Tf 0.200 0.255 0.333 rg 1 0 0 1 410.0 339.0 Tm (83%) Tj ET
+BT /F2 9 Tf 0.082 0.502 0.239 rg 1 0 0 1 490.0 339.0 Tm (75% \(Met\)) Tj ET
+0.973 0.980 0.988 rg
+0.886 0.910 0.941 RG 0.8 w
+40.0 302.0 532.0 26.0 re B
+BT /F2 9 Tf 0.118 0.161 0.231 rg 1 0 0 1 50.0 311.0 Tm (Communication & Soft Skills) Tj ET
+BT /F2 9 Tf 0.000 0.255 0.553 rg 1 0 0 1 240.0 311.0 Tm (87%) Tj ET
+BT /F1 9 Tf 0.200 0.255 0.333 rg 1 0 0 1 320.0 311.0 Tm (94%) Tj ET
+BT /F1 9 Tf 0.200 0.255 0.333 rg 1 0 0 1 410.0 311.0 Tm (88%) Tj ET
+BT /F2 9 Tf 0.082 0.502 0.239 rg 1 0 0 1 490.0 311.0 Tm (75% \(Met\)) Tj ET
+BT /F2 11 Tf 0.000 0.255 0.553 rg 1 0 0 1 40.0 260.0 Tm (EXECUTIVE INSIGHTS & NEXT STEPS) Tj ET
+0.000 0.255 0.553 RG 1.2 w 40.0 254.0 m 572.0 254.0 l S
+0.973 0.980 0.988 rg
+0.796 0.835 0.882 RG 0.8 w
+40.0 118.0 532.0 126.0 re B
+BT /F1 9.2 Tf 0.200 0.255 0.333 rg 1 0 0 1 56.0 220.0 Tm (1. All assessments were proctored inside SkillKwiz secure testing centers with multi-layer ID checks.) Tj ET
+BT /F1 9.2 Tf 0.200 0.255 0.333 rg 1 0 0 1 56.0 198.0 Tm (2. 22 of 25 demo candidates met or exceeded the role readiness threshold across core tracks.) Tj ET
+BT /F1 9.2 Tf 0.200 0.255 0.333 rg 1 0 0 1 56.0 176.0 Tm (3. Hiring teams can shortlist top-quartile profiles immediately, cutting technical interview cycles by ~40%.) Tj ET
+BT /F1 9.2 Tf 0.200 0.255 0.333 rg 1 0 0 1 56.0 154.0 Tm (4. Pair this overview PDF with sample-assessment-details.csv for granular spreadsheet filtering.) Tj ET
+BT /F1 9.2 Tf 0.200 0.255 0.333 rg 1 0 0 1 56.0 132.0 Tm (5. This sample report is provided strictly for demonstration purposes in the SkillKwiz web prototype.) Tj ET
+0.937 0.965 1.000 rg
+0.576 0.773 0.992 RG 0.8 w
+40.0 74.0 532.0 28.0 re B
+BT /F2 8.8 Tf 0.000 0.255 0.553 rg 1 0 0 1 56.0 84.0 Tm (Companion Download Available: sample-assessment-details.csv  |  sample-candidate-report.pdf) Tj ET
+0.796 0.835 0.882 RG 0.8 w 40.0 56.0 m 572.0 56.0 l S
+BT /F1 8 Tf 0.392 0.455 0.545 rg 1 0 0 1 40.0 42.0 Tm (SkillKwiz Demonstration Report - Synthetic sample data only \(no real candidate information\).) Tj ET
+BT /F1 8 Tf 0.392 0.455 0.545 rg 1 0 0 1 40.0 30.0 Tm (5th Block, Jayanagar, Bangalore 560041 | info@skillkwiz.com | +91-9740377330) Tj ET
+BT /F1 8 Tf 0.392 0.455 0.545 rg 1 0 0 1 510.0 36.0 Tm (Page 1 of 1) Tj ET
+endstream
+endobj
+4 0 obj
+<< /Type /Page /Parent 5 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 3 0 R >>
+endobj
+5 0 obj
+<< /Type /Pages /Kids [4 0 R] /Count 1 >>
+endobj
+6 0 obj
+<< /Type /Catalog /Pages 5 0 R >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000079 00000 n 
+0000000154 00000 n 
+0000007495 00000 n 
+0000007631 00000 n 
+0000007688 00000 n 
+trailer
+<< /Size 7 /Root 6 0 R >>
+startxref
+7737
+%%EOF

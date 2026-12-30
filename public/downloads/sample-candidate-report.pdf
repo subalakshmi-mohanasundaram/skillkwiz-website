@@ -1,0 +1,182 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+3 0 obj
+<< /Length 7958 >>
+stream
+0.000 0.255 0.553 rg
+0.0 700.0 612.0 92.0 re f
+1.000 0.616 0.000 rg
+0.0 694.0 153.0 6.0 re f
+0.969 0.235 0.361 rg
+153.0 694.0 153.0 6.0 re f
+0.165 0.545 0.918 rg
+306.0 694.0 153.0 6.0 re f
+0.282 0.792 0.929 rg
+459.0 694.0 153.0 6.0 re f
+BT /F2 24 Tf 1.000 1.000 1.000 rg 1 0 0 1 40.0 750.0 Tm (SkillKwiz) Tj ET
+BT /F1 10 Tf 0.765 0.875 1.000 rg 1 0 0 1 40.0 732.0 Tm (How much do you know?) Tj ET
+BT /F1 9 Tf 0.886 0.910 0.941 rg 1 0 0 1 40.0 714.0 Tm (Authenticated Secure-Center Skill Assessment) Tj ET
+BT /F2 14 Tf 1.000 0.616 0.000 rg 1 0 0 1 390.0 752.0 Tm (CANDIDATE SKILL REPORT) Tj ET
+BT /F1 9 Tf 1.000 1.000 1.000 rg 1 0 0 1 390.0 734.0 Tm (Report ID: SKW-DEMO-2026-0142) Tj ET
+BT /F2 9 Tf 0.282 0.792 0.929 rg 1 0 0 1 390.0 720.0 Tm (Status: DEMO / SAMPLE ONLY) Tj ET
+0.945 0.961 0.976 rg
+0.796 0.835 0.882 RG 0.8 w
+40.0 598.0 532.0 74.0 re B
+BT /F2 9 Tf 0.392 0.455 0.545 rg 1 0 0 1 56.0 650.0 Tm (Candidate Name:) Tj ET
+BT /F2 11 Tf 0.000 0.255 0.553 rg 1 0 0 1 160.0 650.0 Tm (Sample Candidate \(Demo Profile\)) Tj ET
+BT /F2 9 Tf 0.392 0.455 0.545 rg 1 0 0 1 56.0 632.0 Tm (Assessment Track:) Tj ET
+BT /F1 10 Tf 0.122 0.161 0.216 rg 1 0 0 1 160.0 632.0 Tm (Full-Stack Software Engineering \(C#, Java, SQL, React\)) Tj ET
+BT /F2 9 Tf 0.392 0.455 0.545 rg 1 0 0 1 56.0 614.0 Tm (Testing Center:) Tj ET
+BT /F1 10 Tf 0.122 0.161 0.216 rg 1 0 0 1 160.0 614.0 Tm (SkillKwiz Secure Center - Bangalore \(Demo\)) Tj ET
+0.412 0.133 0.435 rg
+456.0 608.0 100.0 54.0 re f
+BT /F2 8 Tf 0.914 0.835 1.000 rg 1 0 0 1 476.0 643.0 Tm (PERCENTILE) Tj ET
+BT /F2 22 Tf 1.000 1.000 1.000 rg 1 0 0 1 485.0 618.0 Tm (85%) Tj ET
+BT /F2 11 Tf 0.000 0.255 0.553 rg 1 0 0 1 40.0 574.0 Tm (IDENTITY & PROCTORING VERIFICATION) Tj ET
+0.000 0.255 0.553 RG 1.2 w 40.0 568.0 m 572.0 568.0 l S
+0.937 0.965 1.000 rg
+0.749 0.859 0.996 RG 0.8 w
+40.0 520.0 126.0 40.0 re B
+BT /F2 8 Tf 0.278 0.333 0.412 rg 1 0 0 1 50.0 544.0 Tm (Biometric Check) Tj ET
+BT /F2 9.5 Tf 0.000 0.255 0.553 rg 1 0 0 1 50.0 529.0 Tm (Verified \(Demo\)) Tj ET
+0.937 0.965 1.000 rg
+0.749 0.859 0.996 RG 0.8 w
+175.0 520.0 126.0 40.0 re B
+BT /F2 8 Tf 0.278 0.333 0.412 rg 1 0 0 1 185.0 544.0 Tm (Photo ID Match) Tj ET
+BT /F2 9.5 Tf 0.000 0.255 0.553 rg 1 0 0 1 185.0 529.0 Tm (Verified \(Demo\)) Tj ET
+0.937 0.965 1.000 rg
+0.749 0.859 0.996 RG 0.8 w
+310.0 520.0 126.0 40.0 re B
+BT /F2 8 Tf 0.278 0.333 0.412 rg 1 0 0 1 320.0 544.0 Tm (Session Integrity) Tj ET
+BT /F2 9.5 Tf 0.000 0.255 0.553 rg 1 0 0 1 320.0 529.0 Tm (99.4% Clean) Tj ET
+0.937 0.965 1.000 rg
+0.749 0.859 0.996 RG 0.8 w
+445.0 520.0 126.0 40.0 re B
+BT /F2 8 Tf 0.278 0.333 0.412 rg 1 0 0 1 455.0 544.0 Tm (Date Completed) Tj ET
+BT /F2 9.5 Tf 0.000 0.255 0.553 rg 1 0 0 1 455.0 529.0 Tm (2026-12-15) Tj ET
+BT /F2 11 Tf 0.000 0.255 0.553 rg 1 0 0 1 40.0 494.0 Tm (DETAILED SKILL SCORES BREAKDOWN) Tj ET
+0.000 0.255 0.553 RG 1.2 w 40.0 488.0 m 572.0 488.0 l S
+0.000 0.255 0.553 rg
+40.0 462.0 532.0 22.0 re f
+BT /F2 9 Tf 1.000 1.000 1.000 rg 1 0 0 1 50.0 470.0 Tm (Skill Domain) Tj ET
+BT /F2 9 Tf 1.000 1.000 1.000 rg 1 0 0 1 230.0 470.0 Tm (Score) Tj ET
+BT /F2 9 Tf 1.000 1.000 1.000 rg 1 0 0 1 290.0 470.0 Tm (Proficiency Bar) Tj ET
+BT /F2 9 Tf 1.000 1.000 1.000 rg 1 0 0 1 460.0 470.0 Tm (Level) Tj ET
+BT /F2 9 Tf 1.000 1.000 1.000 rg 1 0 0 1 520.0 470.0 Tm (Result) Tj ET
+1.000 1.000 1.000 rg
+0.886 0.910 0.941 RG 0.8 w
+40.0 434.0 532.0 28.0 re B
+BT /F2 9.5 Tf 0.118 0.161 0.231 rg 1 0 0 1 50.0 444.0 Tm (C# & .NET Core) Tj ET
+BT /F2 9.5 Tf 0.000 0.255 0.553 rg 1 0 0 1 230.0 444.0 Tm (88/100) Tj ET
+0.886 0.910 0.941 rg
+290.0 443.0 145.0 10.0 re f
+0.165 0.545 0.918 rg
+290.0 443.0 127.6 10.0 re f
+BT /F1 9 Tf 0.200 0.255 0.333 rg 1 0 0 1 460.0 444.0 Tm (Advanced) Tj ET
+BT /F2 9 Tf 0.082 0.502 0.239 rg 1 0 0 1 520.0 444.0 Tm (PASS) Tj ET
+0.973 0.980 0.988 rg
+0.886 0.910 0.941 RG 0.8 w
+40.0 402.0 532.0 28.0 re B
+BT /F2 9.5 Tf 0.118 0.161 0.231 rg 1 0 0 1 50.0 412.0 Tm (Java Enterprise) Tj ET
+BT /F2 9.5 Tf 0.000 0.255 0.553 rg 1 0 0 1 230.0 412.0 Tm (84/100) Tj ET
+0.886 0.910 0.941 rg
+290.0 411.0 145.0 10.0 re f
+0.282 0.792 0.929 rg
+290.0 411.0 121.8 10.0 re f
+BT /F1 9 Tf 0.200 0.255 0.333 rg 1 0 0 1 460.0 412.0 Tm (Proficient) Tj ET
+BT /F2 9 Tf 0.082 0.502 0.239 rg 1 0 0 1 520.0 412.0 Tm (PASS) Tj ET
+1.000 1.000 1.000 rg
+0.886 0.910 0.941 RG 0.8 w
+40.0 370.0 532.0 28.0 re B
+BT /F2 9.5 Tf 0.118 0.161 0.231 rg 1 0 0 1 50.0 380.0 Tm (SQL & Database Design) Tj ET
+BT /F2 9.5 Tf 0.000 0.255 0.553 rg 1 0 0 1 230.0 380.0 Tm (91/100) Tj ET
+0.886 0.910 0.941 rg
+290.0 379.0 145.0 10.0 re f
+0.412 0.133 0.435 rg
+290.0 379.0 131.9 10.0 re f
+BT /F1 9 Tf 0.200 0.255 0.333 rg 1 0 0 1 460.0 380.0 Tm (Expert) Tj ET
+BT /F2 9 Tf 0.082 0.502 0.239 rg 1 0 0 1 520.0 380.0 Tm (PASS) Tj ET
+0.973 0.980 0.988 rg
+0.886 0.910 0.941 RG 0.8 w
+40.0 338.0 532.0 28.0 re B
+BT /F2 9.5 Tf 0.118 0.161 0.231 rg 1 0 0 1 50.0 348.0 Tm (React & Modern Web) Tj ET
+BT /F2 9.5 Tf 0.000 0.255 0.553 rg 1 0 0 1 230.0 348.0 Tm (79/100) Tj ET
+0.886 0.910 0.941 rg
+290.0 347.0 145.0 10.0 re f
+1.000 0.616 0.000 rg
+290.0 347.0 114.5 10.0 re f
+BT /F1 9 Tf 0.200 0.255 0.333 rg 1 0 0 1 460.0 348.0 Tm (Proficient) Tj ET
+BT /F2 9 Tf 0.082 0.502 0.239 rg 1 0 0 1 520.0 348.0 Tm (PASS) Tj ET
+1.000 1.000 1.000 rg
+0.886 0.910 0.941 RG 0.8 w
+40.0 306.0 532.0 28.0 re B
+BT /F2 9.5 Tf 0.118 0.161 0.231 rg 1 0 0 1 50.0 316.0 Tm (System Design Basics) Tj ET
+BT /F2 9.5 Tf 0.000 0.255 0.553 rg 1 0 0 1 230.0 316.0 Tm (82/100) Tj ET
+0.886 0.910 0.941 rg
+290.0 315.0 145.0 10.0 re f
+0.969 0.235 0.361 rg
+290.0 315.0 118.9 10.0 re f
+BT /F1 9 Tf 0.200 0.255 0.333 rg 1 0 0 1 460.0 316.0 Tm (Proficient) Tj ET
+BT /F2 9 Tf 0.082 0.502 0.239 rg 1 0 0 1 520.0 316.0 Tm (PASS) Tj ET
+0.973 0.980 0.988 rg
+0.886 0.910 0.941 RG 0.8 w
+40.0 274.0 532.0 28.0 re B
+BT /F2 9.5 Tf 0.118 0.161 0.231 rg 1 0 0 1 50.0 284.0 Tm (Problem Solving & Logic) Tj ET
+BT /F2 9.5 Tf 0.000 0.255 0.553 rg 1 0 0 1 230.0 284.0 Tm (86/100) Tj ET
+0.886 0.910 0.941 rg
+290.0 283.0 145.0 10.0 re f
+0.000 0.255 0.553 rg
+290.0 283.0 124.7 10.0 re f
+BT /F1 9 Tf 0.200 0.255 0.333 rg 1 0 0 1 460.0 284.0 Tm (Advanced) Tj ET
+BT /F2 9 Tf 0.082 0.502 0.239 rg 1 0 0 1 520.0 284.0 Tm (PASS) Tj ET
+BT /F2 11 Tf 0.000 0.255 0.553 rg 1 0 0 1 40.0 232.0 Tm (ASSESSMENT SUMMARY & RECOMMENDATIONS) Tj ET
+0.000 0.255 0.553 RG 1.2 w 40.0 226.0 m 572.0 226.0 l S
+0.973 0.980 0.988 rg
+0.796 0.835 0.882 RG 0.8 w
+40.0 108.0 532.0 108.0 re B
+BT /F2 9.5 Tf 0.118 0.161 0.231 rg 1 0 0 1 56.0 194.0 Tm (Total Questions Attempted:  120  |  Correct: 102  |  Duration: 95 / 120 mins) Tj ET
+BT /F2 9.5 Tf 0.000 0.255 0.553 rg 1 0 0 1 56.0 174.0 Tm (Strengths:) Tj ET
+BT /F1 9.5 Tf 0.200 0.255 0.333 rg 1 0 0 1 115.0 174.0 Tm (Strong relational modeling, clean C# API architecture, and fast debugging.) Tj ET
+BT /F2 9.5 Tf 0.000 0.255 0.553 rg 1 0 0 1 56.0 154.0 Tm (Growth Areas:) Tj ET
+BT /F1 9.5 Tf 0.200 0.255 0.333 rg 1 0 0 1 130.0 154.0 Tm (Advanced React state optimization and distributed caching trade-offs.) Tj ET
+BT /F2 9.5 Tf 0.412 0.133 0.435 rg 1 0 0 1 56.0 134.0 Tm (Hiring Recommendation:) Tj ET
+BT /F2 9.5 Tf 0.082 0.502 0.239 rg 1 0 0 1 178.0 134.0 Tm (Strongly Recommended for Technical Final Round \(Demo Output\).) Tj ET
+BT /F1 8.5 Tf 0.392 0.455 0.545 rg 1 0 0 1 56.0 118.0 Tm (Note: All figures above are fictional demonstration values for frontend preview.) Tj ET
+0.996 0.953 0.780 rg
+0.961 0.620 0.043 RG 0.8 w
+40.0 72.0 532.0 26.0 re B
+BT /F2 8.5 Tf 0.573 0.251 0.055 rg 1 0 0 1 56.0 82.0 Tm (VERIFIED DEMO ARTIFACT  |  Generated for AOW Information Technology Pvt Ltd SkillKwiz Assignment Review) Tj ET
+0.796 0.835 0.882 RG 0.8 w 40.0 56.0 m 572.0 56.0 l S
+BT /F1 8 Tf 0.392 0.455 0.545 rg 1 0 0 1 40.0 42.0 Tm (SkillKwiz Demonstration Report - Synthetic sample data only \(no real candidate information\).) Tj ET
+BT /F1 8 Tf 0.392 0.455 0.545 rg 1 0 0 1 40.0 30.0 Tm (5th Block, Jayanagar, Bangalore 560041 | info@skillkwiz.com | +91-9740377330) Tj ET
+BT /F1 8 Tf 0.392 0.455 0.545 rg 1 0 0 1 510.0 36.0 Tm (Page 1 of 1) Tj ET
+endstream
+endobj
+4 0 obj
+<< /Type /Page /Parent 5 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 3 0 R >>
+endobj
+5 0 obj
+<< /Type /Pages /Kids [4 0 R] /Count 1 >>
+endobj
+6 0 obj
+<< /Type /Catalog /Pages 5 0 R >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000079 00000 n 
+0000000154 00000 n 
+0000008164 00000 n 
+0000008300 00000 n 
+0000008357 00000 n 
+trailer
+<< /Size 7 /Root 6 0 R >>
+startxref
+8406
+%%EOF
